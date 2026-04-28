@@ -1,0 +1,5 @@
+threshold_db,strategy,water_pixels,water_area_ha,mean_db,note
+-12,Very loose / maximum sensitivity,26211,262.11,-15.73,Largest candidate area; highest sensitivity but many terrain/shadow false positives are likely.
+-14,Loose / early warning,17426,174.26,-17.15,Broad candidate area; useful for early warning when followed by speckle and morphology cleanup.
+-16,Moderate / balanced screening,11360,113.6,-18.32,Intermediate result; reduces many weak dark pixels while preserving more water edge than -18 dB.
+-18,Strict / confirmation mapping,6195,61.95,-19.46,Smallest and darkest core water area; conservative but may omit rough water and lake margins.
